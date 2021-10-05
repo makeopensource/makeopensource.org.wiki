@@ -1,5 +1,3 @@
-MakeOpenSource
-
 # Authenticator
 An authenticator app is an application that acts as a secondary device to verify your identity during logins. Authenticator (2FA) apps are meant to increase the security of account-based platforms by using your phone as an additional key needed to unlock accounts. 
 An open-source authenticator app with additional quality-of-life features that easily integrates into existing applications and offers similar/better levels of security and convenience as paid alternatives.
